@@ -50,6 +50,7 @@ Support Vector Regression (SVR)
 Random Forest Regressor
 LSTM (if applicable in notebook)
 Hybrid models (Price + Sentiment)
+
 📐 Evaluation Metrics
 Mean Squared Error (MSE)
 Root Mean Squared Error (RMSE)
